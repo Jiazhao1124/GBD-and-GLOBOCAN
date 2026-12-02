@@ -1,0 +1,6 @@
+data/*.csv
+data/*.tsv
+!data/results/
+.DS_Store
+__pycache__/
+.Rhistory
