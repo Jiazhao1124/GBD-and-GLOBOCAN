@@ -1,7 +1,7 @@
 # Stability and agreement of national cancer mortality estimates: GBD 2021, GBD 2023 and GLOBOCAN 2024
 
 Code and derived data for the manuscript of the same title (Song J, et al.; submitted to the *International Journal of Cancer*).
-GitHub: https://github.com/Jiazhao1124/GBD-and-GLOBOCAN · Zenodo DOI: [to be assigned]
+GitHub: https://github.com/Jiazhao1124/GBD-and-GLOBOCAN
 
 ## Contents
 
