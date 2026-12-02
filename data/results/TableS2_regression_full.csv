@@ -1,0 +1,49 @@
+outcome,model,term,coef,ci_low,ci_high,p,n,r2
+GBD (anchored 2024) vs GLOBOCAN,Model 1,vr,-0.119,-0.195,-0.044,0.002,179,0.227
+GBD (anchored 2024) vs GLOBOCAN,Model 1,sdi10,-0.031,-0.055,-0.006,0.0157,179,0.227
+GBD (anchored 2024) vs GLOBOCAN,Model 1,lpop,-0.035,-0.076,0.005,0.0855,179,0.227
+GBD (anchored 2024) vs GLOBOCAN,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.CEECA]",-0.061,-0.109,-0.013,0.0131,179,0.33
+GBD (anchored 2024) vs GLOBOCAN,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.LAC]",0.036,-0.041,0.113,0.3589,179,0.33
+GBD (anchored 2024) vs GLOBOCAN,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.NAME]",0.16,0.013,0.307,0.0333,179,0.33
+GBD (anchored 2024) vs GLOBOCAN,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.SA]",0.061,-0.121,0.242,0.5121,179,0.33
+GBD (anchored 2024) vs GLOBOCAN,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.SEAO]",0.005,-0.079,0.088,0.9156,179,0.33
+GBD (anchored 2024) vs GLOBOCAN,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.SSA]",0.228,0.084,0.373,0.002,179,0.33
+GBD (anchored 2024) vs GLOBOCAN,Model 2 (+ super-region),vr,-0.01,-0.096,0.076,0.8285,179,0.33
+GBD (anchored 2024) vs GLOBOCAN,Model 2 (+ super-region),sdi10,-0.01,-0.041,0.021,0.519,179,0.33
+GBD (anchored 2024) vs GLOBOCAN,Model 2 (+ super-region),lpop,-0.039,-0.078,-0.001,0.0461,179,0.33
+GBD 2021 forecast vs GLOBOCAN,Model 1,vr,-0.141,-0.203,-0.078,0.0,179,0.236
+GBD 2021 forecast vs GLOBOCAN,Model 1,sdi10,-0.009,-0.029,0.01,0.3581,179,0.236
+GBD 2021 forecast vs GLOBOCAN,Model 1,lpop,-0.047,-0.084,-0.01,0.0126,179,0.236
+GBD 2021 forecast vs GLOBOCAN,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.CEECA]",-0.012,-0.058,0.034,0.6053,179,0.282
+GBD 2021 forecast vs GLOBOCAN,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.LAC]",0.047,-0.023,0.117,0.1904,179,0.282
+GBD 2021 forecast vs GLOBOCAN,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.NAME]",0.148,0.044,0.252,0.0052,179,0.282
+GBD 2021 forecast vs GLOBOCAN,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.SA]",0.07,-0.172,0.311,0.5715,179,0.282
+GBD 2021 forecast vs GLOBOCAN,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.SEAO]",0.053,-0.046,0.152,0.2953,179,0.282
+GBD 2021 forecast vs GLOBOCAN,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.SSA]",0.15,0.024,0.275,0.0196,179,0.282
+GBD 2021 forecast vs GLOBOCAN,Model 2 (+ super-region),vr,-0.057,-0.126,0.011,0.1015,179,0.282
+GBD 2021 forecast vs GLOBOCAN,Model 2 (+ super-region),sdi10,0.001,-0.028,0.029,0.9621,179,0.282
+GBD 2021 forecast vs GLOBOCAN,Model 2 (+ super-region),lpop,-0.05,-0.087,-0.013,0.0082,179,0.282
+Cancer revision index,Model 1,vr,-0.125,-0.183,-0.067,0.0,179,0.34
+Cancer revision index,Model 1,sdi10,-0.016,-0.034,0.002,0.0841,179,0.34
+Cancer revision index,Model 1,lpop,-0.016,-0.037,0.005,0.136,179,0.34
+Cancer revision index,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.CEECA]",-0.011,-0.041,0.02,0.4985,179,0.387
+Cancer revision index,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.LAC]",0.004,-0.047,0.055,0.873,179,0.387
+Cancer revision index,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.NAME]",0.14,0.023,0.257,0.0193,179,0.387
+Cancer revision index,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.SA]",0.065,-0.092,0.222,0.416,179,0.387
+Cancer revision index,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.SEAO]",0.053,-0.029,0.134,0.2092,179,0.387
+Cancer revision index,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.SSA]",0.098,-0.019,0.216,0.1018,179,0.387
+Cancer revision index,Model 2 (+ super-region),vr,-0.04,-0.114,0.033,0.2834,179,0.387
+Cancer revision index,Model 2 (+ super-region),sdi10,-0.015,-0.04,0.009,0.2245,179,0.387
+Cancer revision index,Model 2 (+ super-region),lpop,-0.022,-0.043,-0.001,0.0392,179,0.387
+CVD revision index,Model 1,vr,-0.104,-0.15,-0.059,0.0,179,0.309
+CVD revision index,Model 1,sdi10,-0.012,-0.028,0.004,0.1445,179,0.309
+CVD revision index,Model 1,lpop,-0.021,-0.04,-0.002,0.0282,179,0.309
+CVD revision index,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.CEECA]",0.019,-0.01,0.049,0.191,179,0.352
+CVD revision index,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.LAC]",0.022,-0.021,0.065,0.3096,179,0.352
+CVD revision index,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.NAME]",0.112,0.033,0.191,0.0054,179,0.352
+CVD revision index,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.SA]",0.068,-0.04,0.176,0.2153,179,0.352
+CVD revision index,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.SEAO]",0.049,-0.018,0.115,0.1498,179,0.352
+CVD revision index,Model 2 (+ super-region),"C(sr, Treatment('HI'))[T.SSA]",0.112,0.032,0.192,0.0063,179,0.352
+CVD revision index,Model 2 (+ super-region),vr,-0.045,-0.094,0.005,0.0758,179,0.352
+CVD revision index,Model 2 (+ super-region),sdi10,-0.005,-0.025,0.015,0.6016,179,0.352
+CVD revision index,Model 2 (+ super-region),lpop,-0.023,-0.044,-0.003,0.0228,179,0.352

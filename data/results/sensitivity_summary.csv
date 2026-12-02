@@ -1,0 +1,5 @@
+setting,n,median_pct,median_abs,gt25
+"Main: GBD anchored 2024 vs GLOBOCAN all cancers (C00-97), deaths",179,11.1,15.5,31.3
+GLOBOCAN excluding NMSC,179,11.7,15.9,31.8
+Countries with population >= 1 million,158,9.0,14.8,29.7
+GBD 2021 raw forecast for 2024,179,4.8,12.3,22.9

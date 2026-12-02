@@ -1,0 +1,14 @@
+,n,glo_M,gbd_M,median_pct,q1,q3,median_abs,gt25,no_overlap
+All countries,179.0,9.8,10.7,11.1,-1.5,26.1,15.5,31.3,40.8
+No VR (methods 3-4),93.0,2.9,3.4,13.5,-10.6,52.3,23.0,47.3,46.2
+VR (methods 1-2),86.0,6.8,7.3,8.8,2.5,19.5,10.5,14.0,34.9
+Low SDI tertile,60.0,1.0,1.3,20.2,-4.1,61.7,26.0,51.7,43.3
+Middle SDI tertile,59.0,5.3,5.6,12.0,-4.5,26.1,18.3,33.9,50.8
+High SDI tertile,60.0,3.5,3.9,7.7,-0.3,15.6,10.7,8.3,28.3
+"Central Europe, Eastern Europe, and Central Asia",29.0,0.8,0.9,0.8,-6.0,5.9,6.0,6.9,17.2
+High-income,32.0,2.7,3.0,14.0,7.3,17.1,14.0,0.0,37.5
+Latin America and Caribbean,26.0,0.6,0.7,16.7,4.6,30.5,16.7,34.6,46.2
+North Africa and Middle East,21.0,0.5,0.5,-7.6,-18.3,15.5,18.3,47.6,52.4
+South Asia,5.0,1.2,1.4,20.6,16.3,26.8,20.6,40.0,40.0
+"Southeast Asia, East Asia, and Oceania",20.0,3.4,3.4,0.6,-12.3,13.7,13.7,5.0,30.0
+Sub-Saharan Africa,46.0,0.5,0.8,37.7,4.7,73.2,41.5,69.6,54.3
